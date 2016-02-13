@@ -1,0 +1,20 @@
+# Application
+You need .NET framework installed in order to run it.
+
+## Configure
+You should configure this application to use your router settings.
+Open App.config file and edit it to match your config:
+>     <appSettings>
+>       <add key="login" value="admin"/>
+>       <add key="password" value="password"/>
+>       <add key="baseUrl" value="http://192.168.8.1"/>
+>       <add key="monitorIntervalSeconds" value="30"/>
+>     </appSettings>
+
+## Download
+You can find executable files at the [Binaries](https://github.com/kotylo/b315s-change-network/tree/master/Binaries) folder.
+Here is direct link:
+* [v1.0.0](https://github.com/kotylo/b315s-change-network/blob/master/Binaries/AlwaysLte-1.0.0.zip?raw=true)
+
+# Privacy
+No personal information is stored or passed anywhere with this app. It is simply created for convenience of having better Internet connection with this shitty router.
