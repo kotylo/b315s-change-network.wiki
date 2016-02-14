@@ -16,5 +16,8 @@ You can find executable files at the [Binaries](https://github.com/kotylo/b315s-
 Here is direct link:
 * [v1.0.0](https://github.com/kotylo/b315s-change-network/blob/master/Binaries/AlwaysLte-1.0.0.zip?raw=true)
 
+## Screenshot
+![Screenshot](https://github.com/kotylo/b315s-change-network/blob/master/Binaries/always-lte.png)
+
 # Privacy
 No personal information is stored or passed anywhere with this app. It is simply created for convenience of having better Internet connection with this shitty router.
