@@ -14,7 +14,7 @@ Open App.config file and edit it to match your config:
 ## Download
 You can find executable files at the [Binaries](https://github.com/kotylo/b315s-change-network/tree/master/Binaries) folder.
 Here is direct link:
-* [**v1.1.0**] (https://github.com/kotylo/b315s-change-network/blob/master/Binaries/AlwaysLte-1.1.0.zip?raw=true) 2016-03-23 
+* [**v1.1.0**] (https://github.com/kotylo/b315s-change-network/blob/master/Binaries/AlwaysLte-1.1.0.zip?raw=true) 2016-04-07 
 * [v1.0.0] (https://github.com/kotylo/b315s-change-network/blob/master/Binaries/AlwaysLte-1.0.0.zip?raw=true) 2016-02-13
 
 ### Changelog
